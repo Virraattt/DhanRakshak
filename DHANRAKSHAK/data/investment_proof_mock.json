@@ -1,0 +1,222 @@
+{
+  "meta": {
+    "form": "Form 12BB",
+    "financial_year": "2024-25",
+    "assessment_year": "2025-26",
+    "generated_by": "DhanRakshak ITR Platform",
+    "generated_at": "2025-03-25T11:30:00+05:30"
+  },
+  "taxpayer": {
+    "name": "Arjun Mehta",
+    "pan": "ABCPM1234D",
+    "employee_id": "EMP-20241101",
+    "designation": "Software Engineer",
+    "employer": "TechNova Solutions Pvt. Ltd.",
+    "employer_tan": "MUMT01234A",
+    "dob": "1995-07-14",
+    "mobile": "+91-9876543210",
+    "email": "arjun.mehta@technova.in",
+    "address": "Flat 4B, Sunrise Apartments, Koramangala, Bengaluru - 560034"
+  },
+  "section_80C": {
+    "max_limit": 150000,
+    "total_claimed": 148000,
+    "investments": [
+      {
+        "type": "Life Insurance Premium",
+        "insurer": "LIC of India",
+        "policy_number": "985432167",
+        "policy_holder": "Self",
+        "annual_premium": 24000,
+        "receipt_number": "LIC-REC-2024-007821",
+        "receipt_date": "2024-09-15",
+        "proof_document": "lic_premium_receipt_fy2425.pdf"
+      },
+      {
+        "type": "Public Provident Fund (PPF)",
+        "bank": "State Bank of India",
+        "account_number": "PPF-SBI-0098765",
+        "annual_deposit": 50000,
+        "passbook_reference": "SBI-PPF-STMT-2425",
+        "last_deposit_date": "2025-03-10",
+        "proof_document": "ppf_passbook_fy2425.pdf"
+      },
+      {
+        "type": "ELSS - Equity Linked Savings Scheme",
+        "fund_house": "Axis Mutual Fund",
+        "scheme_name": "Axis Long Term Equity Fund - Direct Growth",
+        "folio_number": "AXS-MF-90123456",
+        "investment_mode": "SIP",
+        "monthly_sip": 5000,
+        "annual_investment": 60000,
+        "statement_date": "2025-03-31",
+        "proof_document": "axis_elss_statement_fy2425.pdf"
+      },
+      {
+        "type": "Employee Provident Fund (EPF)",
+        "uan": "100987654321",
+        "employee_contribution": 14000,
+        "employer_contribution": 14000,
+        "total_contribution": 28000,
+        "source": "Salary Slip (auto-captured)",
+        "proof_document": "uan_member_passbook_fy2425.pdf"
+      }
+    ]
+  },
+  "section_80D": {
+    "max_limit_self_family": 25000,
+    "max_limit_parents_senior": 50000,
+    "total_claimed": 32000,
+    "premiums": [
+      {
+        "type": "Health Insurance - Self & Family",
+        "insurer": "Star Health Insurance",
+        "policy_number": "SH-FAM-2024-00123456",
+        "members_covered": ["Self", "Spouse", "Child"],
+        "annual_premium": 18000,
+        "payment_mode": "Net Banking",
+        "payment_date": "2024-07-01",
+        "receipt_number": "SH-REC-2024-0078231",
+        "proof_document": "star_health_premium_receipt_fy2425.pdf"
+      },
+      {
+        "type": "Health Insurance - Parents (Senior Citizens)",
+        "insurer": "National Insurance Co.",
+        "policy_number": "NIC-SR-2024-00567890",
+        "members_covered": ["Father (age 67)", "Mother (age 64)"],
+        "annual_premium": 14000,
+        "payment_mode": "UPI",
+        "payment_date": "2024-08-20",
+        "receipt_number": "NIC-REC-2024-0023451",
+        "proof_document": "nic_parents_health_premium_fy2425.pdf"
+      }
+    ]
+  },
+  "hra": {
+    "section": "Section 10(13A)",
+    "total_rent_paid_annual": 168000,
+    "monthly_rent": 14000,
+    "landlord": {
+      "name": "Suresh Krishnamurthy",
+      "pan": "BMNSK5678F",
+      "pan_required": true,
+      "reason": "Annual rent exceeds ₹1,00,000"
+    },
+    "rental_period": {
+      "from": "2024-04-01",
+      "to": "2025-03-31"
+    },
+    "city": "Bengaluru",
+    "city_tier": "Metro",
+    "rent_receipts": [
+      { "month": "April 2024", "amount": 14000, "receipt_no": "RR-APR-2024" },
+      { "month": "May 2024", "amount": 14000, "receipt_no": "RR-MAY-2024" },
+      { "month": "June 2024", "amount": 14000, "receipt_no": "RR-JUN-2024" },
+      { "month": "July 2024", "amount": 14000, "receipt_no": "RR-JUL-2024" },
+      { "month": "August 2024", "amount": 14000, "receipt_no": "RR-AUG-2024" },
+      { "month": "September 2024", "amount": 14000, "receipt_no": "RR-SEP-2024" },
+      { "month": "October 2024", "amount": 14000, "receipt_no": "RR-OCT-2024" },
+      { "month": "November 2024", "amount": 14000, "receipt_no": "RR-NOV-2024" },
+      { "month": "December 2024", "amount": 14000, "receipt_no": "RR-DEC-2024" },
+      { "month": "January 2025", "amount": 14000, "receipt_no": "RR-JAN-2025" },
+      { "month": "February 2025", "amount": 14000, "receipt_no": "RR-FEB-2025" },
+      { "month": "March 2025", "amount": 14000, "receipt_no": "RR-MAR-2025" }
+    ],
+    "proof_documents": [
+      "rent_receipts_fy2425.pdf",
+      "rental_agreement_fy2425.pdf"
+    ]
+  },
+  "section_80E": {
+    "type": "Education Loan Interest",
+    "max_limit": "No limit (actual interest paid)",
+    "lender": "HDFC Credila Financial Services",
+    "loan_account_number": "HDFC-EDU-2020-56789",
+    "course": "M.Tech - Computer Science",
+    "institution": "IIT Hyderabad",
+    "loan_disbursed_year": 2020,
+    "annual_interest_paid": 42000,
+    "principal_outstanding": 280000,
+    "interest_certificate_date": "2025-04-05",
+    "proof_document": "hdfc_credila_interest_certificate_fy2425.pdf"
+  },
+  "section_80G": {
+    "total_claimed": 10000,
+    "donations": [
+      {
+        "organization": "CRY - Child Rights and You",
+        "pan": "AABCC0123P",
+        "80g_registration_number": "CIR/II/80G/2019/00456",
+        "donation_type": "100% deduction",
+        "amount": 5000,
+        "payment_mode": "UPI",
+        "payment_date": "2024-11-15",
+        "receipt_number": "CRY-REC-2024-00789",
+        "proof_document": "cry_donation_receipt_fy2425.pdf"
+      },
+      {
+        "organization": "PM CARES Fund",
+        "pan": "AAECP2522P",
+        "80g_registration_number": "PM-CARES-80G-2020",
+        "donation_type": "100% deduction (no limit)",
+        "amount": 5000,
+        "payment_mode": "Net Banking",
+        "payment_date": "2025-01-26",
+        "receipt_number": "PMCF-REC-2025-00123",
+        "proof_document": "pmcares_donation_receipt_fy2425.pdf"
+      }
+    ]
+  },
+  "section_80TTA": {
+    "type": "Savings Account Interest",
+    "max_limit": 10000,
+    "total_interest_earned": 7800,
+    "accounts": [
+      {
+        "bank": "HDFC Bank",
+        "account_number": "XXXX-XXXX-4521",
+        "interest_fy2425": 4200,
+        "proof_document": "hdfc_savings_interest_statement_fy2425.pdf"
+      },
+      {
+        "bank": "ICICI Bank",
+        "account_number": "XXXX-XXXX-8834",
+        "interest_fy2425": 3600,
+        "proof_document": "icici_savings_interest_statement_fy2425.pdf"
+      }
+    ]
+  },
+  "home_loan": {
+    "section_principal": "80C (included above)",
+    "section_interest": "24(b)",
+    "lender": "ICICI Bank Home Loans",
+    "loan_account": "ICICI-HL-2022-004321",
+    "property_address": "Plot 12, Whitefield Layout, Bengaluru - 560066",
+    "property_type": "Self-Occupied",
+    "loan_sanctioned_date": "2022-06-15",
+    "annual_principal_paid": 0,
+    "annual_interest_paid": 185000,
+    "max_deduction_interest": 200000,
+    "repayment_certificate_date": "2025-04-10",
+    "proof_document": "icici_home_loan_repayment_cert_fy2425.pdf"
+  },
+  "summary": {
+    "gross_total_income_estimated": 1200000,
+    "deductions": {
+      "section_80C": 148000,
+      "section_80D": 32000,
+      "section_80E": 42000,
+      "section_80G": 10000,
+      "section_80TTA": 7800,
+      "section_24b_home_loan_interest": 185000,
+      "standard_deduction": 50000
+    },
+    "total_deductions": 474800,
+    "estimated_taxable_income": 725200,
+    "tax_regime": "Old Regime",
+    "form_12bb_submitted": true,
+    "submission_date": "2025-03-20",
+    "blockchain_hash": "0x3f4a9c12e78b0d5621ff4ab90cd1e33a7f8b2190a4d5c6e7b8f9012345abcdef",
+    "mongodb_record_id": "dr_itr_arjun_mehta_fy2425_001"
+  }
+}
